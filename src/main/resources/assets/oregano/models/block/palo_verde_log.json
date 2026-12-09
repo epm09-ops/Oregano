@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "oregano:block/palo_verde_log"
+    "end": "oregano:block/palo_verde_log_top",
+    "side": "oregano:block/palo_verde_log_side"
   }
 }

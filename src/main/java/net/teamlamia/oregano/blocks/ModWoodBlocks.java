@@ -1,7 +1,5 @@
 package net.teamlamia.oregano.blocks;
 
-package net.teamlamia.oregano.blocks;
-
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;

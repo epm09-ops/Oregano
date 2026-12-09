@@ -1,0 +1,6 @@
+{
+  "parent": "oregano:block/conglomerate",
+  "textures": {
+    "all": "oregano:block/conglomerate"
+  }
+}

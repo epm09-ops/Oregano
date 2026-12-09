@@ -55,6 +55,8 @@ public class Oregano {
 
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
+        ModFoodItems.register(modEventBus);
+        ModWoodBlocks.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
