@@ -79,6 +79,10 @@ public class Oregano {
             event.accept(ModWoodBlocks.PALO_VERDE_LEAVES);
             event.accept(ModWoodBlocks.PALO_VERDE_LOG);
         }
+        if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
+            event.accept(ModBlocks.CONGLOMERATE);
+            event.accept(ModWoodBlocks.PALO_VERDE_LOG);
+        }
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call
