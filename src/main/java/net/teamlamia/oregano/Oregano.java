@@ -1,6 +1,8 @@
 package net.teamlamia.oregano;
 
 import net.teamlamia.oregano.blocks.ModBlocks;
+import net.teamlamia.oregano.blocks.ModWoodBlocks;
+import net.teamlamia.oregano.item.ModFoodItems;
 import net.teamlamia.oregano.item.ModItems;
 import org.slf4j.Logger;
 
@@ -68,13 +70,12 @@ public class Oregano {
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
-            event.accept(ModItems.ALMOND);
-            event.accept(ModItems.YOGHURT);
+            event.accept(ModFoodItems.ALMOND);
+            event.accept(ModFoodItems.YOGHURT);
         }
-
         if (event.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS) {
-            event.accept(ModBlocks.PALO_VERDE_LEAVES);
-            event.accept(ModBlocks.PALO_VERDE_LOG);
+            event.accept(ModWoodBlocks.PALO_VERDE_LEAVES);
+            event.accept(ModWoodBlocks.PALO_VERDE_LOG);
         }
     }
 

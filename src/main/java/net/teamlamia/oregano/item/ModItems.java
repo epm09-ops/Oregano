@@ -9,12 +9,6 @@ import net.teamlamia.oregano.Oregano;
 public class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(Oregano.MOD_ID);
 
-    public static final DeferredItem<Item> ALMOND = ITEMS.register("almond",
-            () -> new Item(new Item.Properties()));
-    public static final DeferredItem<Item> YOGHURT = ITEMS.register("yoghurt",
-            () -> new Item(new Item.Properties()));
-
-
     public static void register(IEventBus eventBus) {
       ITEMS.register(eventBus);
     }

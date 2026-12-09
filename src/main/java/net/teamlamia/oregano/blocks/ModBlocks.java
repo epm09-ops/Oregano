@@ -18,13 +18,9 @@ public class ModBlocks {
     public static final DeferredRegister.Blocks BLOCKS =
             DeferredRegister.createBlocks(Oregano.MOD_ID);
 
-    public static final DeferredBlock<Block> PALO_VERDE_LEAVES = registerBlock("palo_verde_leaves",
+    public static final DeferredBlock<Block> CONGLOMERATE = registerBlock("conglomerate",
             () -> new Block(BlockBehaviour.Properties.of()
-                    .strength(4f).sound(SoundType.CHERRY_LEAVES)));
-
-    public static final DeferredBlock<Block> PALO_VERDE_LOG = registerBlock("palo_verde_log",
-            () -> new Block(BlockBehaviour.Properties.of()
-                    .strength(4f).sound(SoundType.BAMBOO_WOOD)));
+                    .strength(4f).sound(SoundType.STONE)));
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {
         DeferredBlock<T> toReturn = BLOCKS.register(name, block);
