@@ -1,6 +1,5 @@
 {
-  "parent": "oregano:block/palo_verde_leaves",
-  "textures": {
+  "parent": "minecraft:block/leaves",
     "all": "oregano:block/palo_verde_leaves"
   }
 }
